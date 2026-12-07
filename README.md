@@ -2,7 +2,7 @@
 
 **Guangyuan Li**, Shuolin Xu, Xiaoda Yang, Lei Zhao, Wei Xing, Xiaobin Hu, Shuicheng Yan
 
-[<img src="assets/icons/easyswitch.svg" alt="" width="20" height="20" align="absmiddle"> Project page](https://guangyuankk.github.io/easyswitch/) · [<img src="assets/icons/arxiv.png" alt="" width="20" height="20" align="absmiddle"> Paper on arXiv](https://arxiv.org/abs/2612.05000) · [<img src="assets/icons/hugging-face.svg" alt="" width="20" height="20" align="absmiddle"> EasySwitch-Bench on Hugging Face](https://huggingface.co/datasets/LuckyLiGY/EasySwitch-Bench)
+[<img src="assets/icons/easyswitch.svg" alt="" width="20" height="20" align="absmiddle"> Project page](https://guangyuankk.github.io/easyswitch/) · [<img src="assets/icons/arxiv.png" alt="" width="20" height="20" align="absmiddle"> Paper](https://arxiv.org/abs/2612.05000) · [<img src="assets/icons/hugging-face.svg" alt="" width="20" height="20" align="absmiddle"> EasySwitch-Bench](https://huggingface.co/datasets/LuckyLiGY/EasySwitch-Bench)
 
 A streaming presenter picks up a product, puts it down and introduces another. When the first product returns, it should still look the same, and the presenter's face and surroundings should remain consistent throughout the shot. EasySwitch stores each reference's semantic and appearance features under a persistent ID. A content-adaptive reference modulator selects how much of the requested reference to use as each new video chunk is generated.
 
