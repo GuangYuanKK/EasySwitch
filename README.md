@@ -8,7 +8,7 @@ A streaming presenter picks up a product, puts it down and introduces another. W
 
 ![EasySwitch architecture showing how reference features are stored by ID and recalled during streaming generation](https://guangyuankk.github.io/easyswitch/assets/figures/overview.png)
 
-The implementation will be released here.
+**New!! We will release the code in the next few days.**
 
 ## EasySwitch-Bench
 
