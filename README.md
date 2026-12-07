@@ -1,4 +1,4 @@
-# EasySwitch
+## EasySwitch
 
 Code repository for the paper *EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars*.
 
