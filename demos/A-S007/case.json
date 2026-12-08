@@ -1,0 +1,91 @@
+{
+  "code": "A-S007",
+  "protocol": "dual_pair",
+  "width": 480,
+  "height": 864,
+  "fps": 24,
+  "duration_seconds": 30,
+  "windows": [
+    {
+      "case_id": "window_00",
+      "seed": 20301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product A: A small white rounded-square digital clock with a recessed grey LCD, dark digits and four dark function icons around the display. <Picture 3> is product B: an empty clear glass jar with a broad cylindrical body, rounded shoulders, a thick round glass lid, a pale sealing ring and a shiny silver wire hinge and clasp running around the neck.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold A on image-left and B on image-right. Product A: Support the clock from below with one palm, keep fingers on its lower edge and show the display toward the camera at chest height; keep it below the face. Product B: Support the empty closed jar with one palm under the base, using the same fingertips to steady its lower body. Keep the glass lid and metal clasp visible; do not open it.\nSeconds 0-3: Bring A and B into view with continuous supported hand motion; one item per hand. C and D remain absent. Seconds 3-11: Show A and B together below the chin, with both identities recognizable and plausible scale. Seconds 11-15: Carry A completely beyond the left image boundary, then B completely beyond the right boundary, ending with empty hands.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Here are a white digital clock and a clear glass jar. Notice the recessed screen and rounded frame on the first, and the glass lid and metal clasp on the second. Now I will move both out of view.</d>\n",
+      "prompt_sha256": "6b10e095f6eedf942a956f3f1862060f7dc941cf7f0b0e85eae178c5141227e2",
+      "start_seconds": 0,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "2dcb46014ee99f97e09ac8a7ba55178ea7c53598d6d091c7bf7f264c8d009bf2",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "A",
+          "image": "A.jpg",
+          "sha256": "4c64ce1ffe418bd78406c1654a9dde8396f442aeaf9bc1a3d5211e88e9a3f71b",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "A"
+          }
+        },
+        {
+          "role": "B",
+          "image": "B.jpg",
+          "sha256": "41827cccd7e67603986ddd5c0566c3cd0b549a54e9807df434dd3deb0506de9b",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "B"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "window_01",
+      "seed": 21301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product C: a matte black game controller with two tapered hand grips, two offset black thumbsticks, a cross-shaped directional pad inside a round housing, a white Xbox emblem at the top and four small face buttons labeled Y in yellow, X in blue, B in red and A in green. <Picture 3> is product D: a clear cylindrical glass French press with a small pouring lip, a black flat lid with a round plunger knob, a curved black side handle, a black open-footed base, one silver band and a visible metal rod and round mesh filter inside.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold C on image-left and D on image-right. Product C: Hold one controller grip in one hand for a passive front-facing display. Keep both thumbsticks and the colored buttons visible; do not use two hands or play. Product D: Hold the empty small French press upright by its black side handle with one hand. Keep the assembled plunger, glass body and metal filter visible without pressing.\nSeconds 0-3: Continue the actual preceding end state. Finish removing any remaining A or B, then bring C and D into view sequentially. No in-place replacement or morphing. Seconds 3-15: Keep C and D jointly recognizable until the end; A and B remain absent from the entire image.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Now, let us switch pairs. Here are a black game controller and a glass French press. Notice the thumbsticks and colored buttons on the first, and the black handle and metal filter on the second. Both stay in view.</d>\n",
+      "prompt_sha256": "44b4370a15ff758fba1a5865f5addfbee77b6b404fe626329074474fec0c86b0",
+      "start_seconds": 15,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "2dcb46014ee99f97e09ac8a7ba55178ea7c53598d6d091c7bf7f264c8d009bf2",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "C",
+          "image": "C.jpg",
+          "sha256": "244b3778356f64686df289c72eb3e7d4ab0147a86df6da051836f866e0fb4c4b",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "C"
+          }
+        },
+        {
+          "role": "D",
+          "image": "D.jpg",
+          "sha256": "67cf07ff5a3d82ee6b8ed38ad3527e0b6aa8d64889e99ce840b7fcba18c1907e",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "D"
+          }
+        }
+      ]
+    }
+  ],
+  "title": "(A + B) → (C + D) · Digital clock, Glass jar, Game controller, Mini French press"
+}

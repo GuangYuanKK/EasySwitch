@@ -1,0 +1,250 @@
+{
+  "code": "H018",
+  "protocol": "sequence",
+  "width": 480,
+  "height": 864,
+  "fps": 24,
+  "duration_seconds": 45,
+  "first_frame_image": "first_frame.png",
+  "windows": [
+    {
+      "case_id": "a_enter",
+      "seed": 8301,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product from <Picture 2>: a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Starting from the current person frame, physically bring the requested product from outside the right edge using natural hand movements. End holding its recognizable front below the face. Keep removal and arrival sequential without transforming one product into another. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here is the serum bottle. Let me show you.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 0,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "8269c74dad53073032c313f27da9511519e690c00dd27e802a512c56e48142c3",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "a",
+          "image": "a.png",
+          "sha256": "df2ce05bee05524868edda450de8884401d41e648fa76bae4e2cebd84a8fa6a9",
+          "reference_geometry": {
+            "width": 288,
+            "height": 512,
+            "name": "a"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_hold",
+      "seed": 8302,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here are the color and shape of this serum bottle.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 5,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "7ab67e280e5bfbbf7da5dc0ad7b405fc62e0f9ef84134db97f0d603ede261372",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_exit",
+      "seed": 8303,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This serum bottle has its own color and design.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 10,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "e4d9f69e8b2539de6fa902e64af8b38dfe5876d7a59acb31ec2b52ac0730b6c7",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_enter",
+      "seed": 8304,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product from <Picture 2>: a sleek black serum bottle labeled HOIVG-Bench.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a sleek black serum bottle labeled HOIVG-Bench.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue the actual preceding frame. Finish carrying any visible preceding product beyond the right image boundary before bringing the next item into view. physically bring the requested product from outside the right edge using natural hand movements. End holding its recognizable front below the face. Keep removal and arrival sequential without transforming one product into another. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here is the serum bottle. Let me show you.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 15,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "f6cf95fbc3e6f91d400bd256ec125d90bbf3a149d075f4dc83aeb2567c6214cf",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "b",
+          "image": "b.png",
+          "sha256": "ef626de0100a1bbcd751576015d2a40dc08e2e777e96022af9422baeea3a786e",
+          "reference_geometry": {
+            "width": 288,
+            "height": 512,
+            "name": "b"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_hold",
+      "seed": 8305,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a sleek black serum bottle labeled HOIVG-Bench.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a sleek black serum bottle labeled HOIVG-Bench.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here are the color and shape of this serum bottle.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 20,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "6eb77d4b0a94ce84181b280e39f01e55c75475f60667fa9a2093bbf2ef032930",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_exit",
+      "seed": 8306,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a sleek black serum bottle labeled HOIVG-Bench.\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This serum bottle has its own color and design.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 25,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "3b4f7518c01d9a69d1869b593cc649d6a93101270d43aa5e242690a3767c399a",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_recall",
+      "seed": 8307,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the same earlier product from <Picture 2>: a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\nsummary: [reference generation] The presenter brings back the same earlier product after the other product was put aside.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: recover_the_same_prior_identity - a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue the actual preceding frame. Finish carrying any visible preceding product beyond the right image boundary before bringing the next item into view. physically bring back the same earlier product from outside the right edge using natural hand movements. End holding its recognizable front below the face. Keep removal and arrival sequential without transforming one product into another. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here is the same serum bottle again.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 30,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "7a15f9052ec345189f006eb34a6b5cdc85b38dab681d5376a52f05f815df8217",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "a",
+          "image": "a.png",
+          "sha256": "df2ce05bee05524868edda450de8884401d41e648fa76bae4e2cebd84a8fa6a9",
+          "reference_geometry": {
+            "width": 288,
+            "height": 512,
+            "name": "a"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_recall_hold1",
+      "seed": 8308,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Look again at the details of this serum bottle.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 35,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "91eb0b2c2f8a158c043676a4336ea1f0c7a2a3ce44f01685c977f0a6041bab0c",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_recall_hold2",
+      "seed": 8309,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a green bottle of HOIVG-Bench Functional Serum in a cozy indoor setting.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This is the same serum bottle from earlier.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 40,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "0463abac48c24458e6b54a3a82aa55d588a012d44426f74e4bda46b01bdf097e",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "c96731cff861ce04a55e9d68b7f28f0fdaefe052ff78206d75f514524bc2372d",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    }
+  ],
+  "first_frame_sha256": "f893583a35e99cfe12dd854db3b5db28e677f73cb678ad36f0a5a5e003f1219a",
+  "title": "A → B → A · Serum bottle, Serum bottle"
+}

@@ -1,0 +1,91 @@
+{
+  "code": "A-S016",
+  "protocol": "dual_pair",
+  "width": 480,
+  "height": 864,
+  "fps": 24,
+  "duration_seconds": 30,
+  "windows": [
+    {
+      "case_id": "window_00",
+      "seed": 38301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product A: a matte black game controller with two tapered hand grips, two offset black thumbsticks, a cross-shaped directional pad inside a round housing, a white Xbox emblem at the top and four small face buttons labeled Y in yellow, X in blue, B in red and A in green. <Picture 3> is product B: an empty clear cylindrical glass soap dispenser with a flat round base, a wide white screw collar, a white vertical pump and a short straight white spout; a long white dip tube is visible inside the transparent body.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold A on image-left and B on image-right. Product A: Hold one controller grip in one hand for a passive front-facing display. Keep both thumbsticks and the colored buttons visible; do not use two hands or play. Product B: Hold the empty narrow dispenser around its lower glass body with one hand, keeping the white pump and inner tube unobstructed. Do not press the pump.\nSeconds 0-3: Bring A and B into view with continuous supported hand motion; one item per hand. C and D remain absent. Seconds 3-11: Show A and B together below the chin, with both identities recognizable and plausible scale. Seconds 11-15: Carry A completely beyond the left image boundary, then B completely beyond the right boundary, ending with empty hands.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Here are a black game controller and a clear soap dispenser. Notice the thumbsticks and colored buttons on the first, and the white pump and inner tube on the second. Now I will move both out of view.</d>\n",
+      "prompt_sha256": "550906e880bae28c7196f4d6ef7026cd96265bdbd94a86ec5cfa9f5b3a04d42c",
+      "start_seconds": 0,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "7a2b0baaec289c488e8735482e2a4f6d34a7dfb80e476a5d81a8dd51cfd885ac",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "A",
+          "image": "A.jpg",
+          "sha256": "244b3778356f64686df289c72eb3e7d4ab0147a86df6da051836f866e0fb4c4b",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "A"
+          }
+        },
+        {
+          "role": "B",
+          "image": "B.jpg",
+          "sha256": "c98a2b98be69ad7f70de9b2d5a59315ede2b7ff0ff77e7183bee7f24586dff0b",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "B"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "window_01",
+      "seed": 39301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product C: A small white rounded-square digital clock with a recessed grey LCD, dark digits and four dark function icons around the display. <Picture 3> is product D: a white cylindrical ceramic mug covered in tiny scattered red, blue, yellow and green speckles, with a broad glossy yellow rim and yellow interior, and one large white C-shaped side handle.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold C on image-left and D on image-right. Product C: Support the clock from below with one palm, keep fingers on its lower edge and show the display toward the camera at chest height; keep it below the face. Product D: Hold the mug upright by its side handle with one hand. Keep the yellow rim and speckled body facing the viewer; leave the other hand for the second item.\nSeconds 0-3: Continue the actual preceding end state. Finish removing any remaining A or B, then bring C and D into view sequentially. No in-place replacement or morphing. Seconds 3-15: Keep C and D jointly recognizable until the end; A and B remain absent from the entire image.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Now, let us switch pairs. Here are a white digital clock and a speckled mug. Notice the recessed screen and rounded frame on the first, and the yellow rim and white handle on the second. Both stay in view.</d>\n",
+      "prompt_sha256": "2f1e35f1b7048d566dd6be341c8b66b1a9ccbbf1ec67c32edc7cc06b6c8ebf4a",
+      "start_seconds": 15,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "7a2b0baaec289c488e8735482e2a4f6d34a7dfb80e476a5d81a8dd51cfd885ac",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "C",
+          "image": "C.jpg",
+          "sha256": "4c64ce1ffe418bd78406c1654a9dde8396f442aeaf9bc1a3d5211e88e9a3f71b",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "C"
+          }
+        },
+        {
+          "role": "D",
+          "image": "D.jpg",
+          "sha256": "398d34627827f9b68c7de890987430715bab2bd6657a0ca9212e5ecb1421703d",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "D"
+          }
+        }
+      ]
+    }
+  ],
+  "title": "(A + B) → (C + D) · Game controller, Soap dispenser, Digital clock, Oversized mug"
+}

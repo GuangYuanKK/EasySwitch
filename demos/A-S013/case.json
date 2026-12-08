@@ -1,0 +1,91 @@
+{
+  "code": "A-S013",
+  "protocol": "dual_pair",
+  "width": 480,
+  "height": 864,
+  "fps": 24,
+  "duration_seconds": 30,
+  "windows": [
+    {
+      "case_id": "window_00",
+      "seed": 32301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product A: A slim black round wireless-charging puck with a recessed cross on the top and a small USB-C port on the rim; no cable or phone appears. <Picture 3> is product B: A small grey articulated phone holder shown opened, with two angular wings, pale inner faces and dots, a yellow pivot button and a metal key ring.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold A on image-left and B on image-right. Product A: Support the unconnected charging puck on one palm, hold only its rim with fingertips and tilt the top cross toward the camera; keep it below the face without adding a cable or phone. Product B: Hold the central base in one hand with fingers below the grey wings, show the already-open holder at chest height and let its attached metal ring hang freely; avoid folding it or adding a phone during the joint display.\nSeconds 0-3: Bring A and B into view with continuous supported hand motion; one item per hand. C and D remain absent. Seconds 3-11: Show A and B together below the chin, with both identities recognizable and plausible scale. Seconds 11-15: Carry A completely beyond the left image boundary, then B completely beyond the right boundary, ending with empty hands.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Here are a black charging puck and a grey folding phone holder. Notice the round body and central cross on the first, and the yellow hinge and metal ring on the second. Now I will move both out of view.</d>\n",
+      "prompt_sha256": "6a058d45db9d0c3a3390ca9a71167005c092c77d4b515f6b21bfcbd55c18c9b7",
+      "start_seconds": 0,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "2dcb46014ee99f97e09ac8a7ba55178ea7c53598d6d091c7bf7f264c8d009bf2",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "A",
+          "image": "A.jpg",
+          "sha256": "0ed0d4c994028175419d9307e6cc056c335d4059ca5083440cadff1e11b908d4",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "A"
+          }
+        },
+        {
+          "role": "B",
+          "image": "B.jpg",
+          "sha256": "a7ee4b182b829a70f51e988820a3d4dc732636bab603129e48cebe759df4a3a1",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "B"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "window_01",
+      "seed": 33301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product C: a pale lilac instant camera with a softly rounded rectangular body, a large circular lens housing with a black lens, a small silver mirror beside the lens, a tall clear flash window, a black square viewfinder, two small black circular sensors and faint instax mini 12 lettering on the front. <Picture 3> is product D: A low rectangular light-bamboo block with rounded corners, visible parallel bamboo grain and slots near two opposite edges.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold C on image-left and D on image-right. Product C: Grip one side of the camera body with one hand, with the lens facing the viewer. Keep it below the face and leave the lens and flash unobstructed. Product D: Rest the bamboo block flat on one palm with fingertips around the near lower edge, angle its slotted top toward the camera and keep its broad face below the chin; display the empty stand without a phone.\nSeconds 0-3: Continue the actual preceding end state. Finish removing any remaining A or B, then bring C and D into view sequentially. No in-place replacement or morphing. Seconds 3-15: Keep C and D jointly recognizable until the end; A and B remain absent from the entire image.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Now, let us switch pairs. Here are a lilac instant camera and a bamboo phone stand. Notice the round lens and clear flash on the first, and the wood grain and two slots on the second. Both stay in view.</d>\n",
+      "prompt_sha256": "0a9979fdfdb25670645a75c3edb25c9bbd199ef755316a2646345a1dcf7f4d99",
+      "start_seconds": 15,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "2dcb46014ee99f97e09ac8a7ba55178ea7c53598d6d091c7bf7f264c8d009bf2",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "C",
+          "image": "C.jpg",
+          "sha256": "a4eed63f8cf2a7f0d45acd38f6cabbf375c06255ce61f9d22b360d9f3b754fa9",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "C"
+          }
+        },
+        {
+          "role": "D",
+          "image": "D.jpg",
+          "sha256": "8e19b754c1aff59ac995d7c519fb4bde3aeccf64d2871e22569ed1a83f6d76db",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "D"
+          }
+        }
+      ]
+    }
+  ],
+  "title": "(A + B) → (C + D) · Wireless charger, Folding phone stand, Instant camera, Bamboo phone stand"
+}

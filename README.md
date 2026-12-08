@@ -1,14 +1,187 @@
 # EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars
 
-**Guangyuan Li**, Shuolin Xu, Xiaoda Yang, Lei Zhao, Wei Xing, Xiaobin Hu, Shuicheng Yan
+**Guangyuan Li**<sup>1,3</sup>, Shuolin Xu<sup>2,3</sup>, Xiaoda Yang<sup>1</sup>, Lei Zhao<sup>1,&#42;</sup>, Wei Xing<sup>1</sup>, Xiaobin Hu<sup>3,&#42;</sup>, Shuicheng Yan<sup>3</sup>
 
-[<img src="assets/icons/easyswitch.svg" alt="" width="20" height="20" align="absmiddle"> Project page](https://guangyuankk.github.io/easyswitch/) · [<img src="assets/icons/arxiv.png" alt="" width="20" height="20" align="absmiddle"> Paper](https://arxiv.org/abs/2612.05000) · [<img src="assets/icons/hugging-face.svg" alt="" width="20" height="20" align="absmiddle"> EasySwitch-Bench](https://huggingface.co/datasets/LuckyLiGY/EasySwitch-Bench)
+<sup>1</sup> Zhejiang University &nbsp; <sup>2</sup> Bournemouth University &nbsp; <sup>3</sup> National University of Singapore
+
+<sup>&#42;</sup> Corresponding authors.
+
+<p class="whitespace-nowrap" style="white-space:nowrap;overflow-x:auto"><img src="https://huggingface.co/LuckyLiGY/EasySwitch/resolve/main/assets/icons/arxiv.png" alt="" width="20" height="20" class="inline-block align-middle m-0" style="display:inline-block;vertical-align:middle;margin:0">&nbsp;<a href="https://arxiv.org/abs/2612.05000">Paper</a>&nbsp;·&nbsp;<img src="https://huggingface.co/LuckyLiGY/EasySwitch/resolve/main/assets/icons/easyswitch.svg" alt="" width="20" height="20" class="inline-block align-middle m-0" style="display:inline-block;vertical-align:middle;margin:0">&nbsp;<a href="https://guangyuankk.github.io/easyswitch/">Project&nbsp;Page</a>&nbsp;·&nbsp;<img src="https://huggingface.co/LuckyLiGY/EasySwitch/resolve/main/assets/icons/github.svg" alt="" width="20" height="20" class="inline-block align-middle m-0" style="display:inline-block;vertical-align:middle;margin:0">&nbsp;<a href="https://github.com/GuangYuanKK/EasySwitch">Code</a>&nbsp;·&nbsp;<img src="https://huggingface.co/LuckyLiGY/EasySwitch/resolve/main/assets/icons/hugging-face.svg" alt="" width="20" height="20" class="inline-block align-middle m-0" style="display:inline-block;vertical-align:middle;margin:0">&nbsp;<a href="https://huggingface.co/LuckyLiGY/EasySwitch">Weights</a>&nbsp;·&nbsp;<img src="https://huggingface.co/LuckyLiGY/EasySwitch/resolve/main/assets/icons/hugging-face.svg" alt="" width="20" height="20" class="inline-block align-middle m-0" style="display:inline-block;vertical-align:middle;margin:0">&nbsp;<a href="https://huggingface.co/datasets/LuckyLiGY/EasySwitch-Bench">Bench</a></p>
+
+![EasySwitch teaser showing reference switching and revisiting over 120 seconds](assets/teaser.png)
+
+Reference switching and revisiting over a 120-second A → B → C → D → A → B → C → D sequence, with 15-second stages. Red and green dashed boxes mark lost and preserved reference consistency, respectively.
+
+## Abstract
+
+Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to switch between reference subjects and faithfully reproduce them when revisited, while maintaining avatar and background consistency. However, reference subject information may be lost as temporal context evolves, and its use during generation may unintentionally alter the avatar or background, leading to long-horizon inconsistency. To address these challenges, we propose EasySwitch, which decouples persistent reference storage from content-dependent reference use. Specifically, we design a persistent reference memory that retains semantic and appearance features by reference ID across video chunks. Meanwhile, we introduce a content-adaptive reference modulator that selectively fuses these features according to the content being generated. We construct EasySwitch-bench to evaluate reference switching and revisiting. Experiments on this benchmark and two public datasets show improved reference fidelity, avatar similarity, and visual quality over the evaluated baselines. Our code will be made publicly available.
+
+## Overview
 
 A streaming presenter picks up a product, puts it down and introduces another. When the first product returns, it should still look the same, and the presenter's face and surroundings should remain consistent throughout the shot. EasySwitch stores each reference's semantic and appearance features under a persistent ID. A content-adaptive reference modulator selects how much of the requested reference to use as each new video chunk is generated.
 
 ![EasySwitch architecture showing how reference features are stored by ID and recalled during streaming generation](https://guangyuankk.github.io/easyswitch/assets/figures/overview.png)
 
-**New!! We will release the code in the next few days.**
+## Installation
+
+Use Linux, Python 3.10 or 3.11, CUDA 12.8, and one NVIDIA Hopper GPU. The inference configuration has been checked on an H800 with 80 GB GPU memory and 64 GiB host memory. The complete base-model download is approximately 144 GB. Allow additional disk space for download caches, intermediate tensors, and outputs.
+
+Clone the repository and run the following commands from its root, which contains `inference.py`, `requirements.txt`, `src/`, and `demos/`.
+
+```bash
+git clone https://github.com/GuangYuanKK/EasySwitch.git
+cd EasySwitch
+
+conda create -n easyswitch python=3.11 -y
+conda activate easyswitch
+
+pip install torch==2.8.0 torchvision==0.23.0 \
+  --index-url https://download.pytorch.org/whl/cu128
+pip install -r requirements.txt
+
+# FlashAttention compilation requires the CUDA toolkit, nvcc, and a C++ compiler.
+pip install wheel packaging psutil ninja
+MAX_JOBS=4 pip install flash-attn==2.8.3 --no-build-isolation
+
+pip install -e .
+conda install -c conda-forge "ffmpeg>=5.1" libsndfile -y
+```
+
+Both `ffmpeg` and `ffprobe` must be available on `PATH`. FFmpeg must support H.264/libx264 and AAC. The inference entry point defaults to FlashAttention 2, matching the bundled demo configurations.
+
+```bash
+python -c "import torch, flash_attn; print(torch.cuda.get_device_name())"
+```
+
+## Download Weights
+
+The following download commands populate the `weights/EasySwitch/` and `weights/MiniMax-H3/` directories included in the repository.
+
+### MiniMax H3 base model
+
+Download the **`FL2VA/` partition of `MiniMaxAI/MiniMax-H3`**. It supplies the generation backbone, Qwen image/text encoder, video VAE, audio VAE, processor, and tokenizer. Preserve the downloaded directory structure. The command pins the base-model revision used to check the component configurations and weight indexes. [Base model](https://huggingface.co/MiniMaxAI/MiniMax-H3)
+
+```bash
+hf download MiniMaxAI/MiniMax-H3 \
+  --revision 12253298adb81e36757eabebb81d2ba1c0cc70cc \
+  --include "model_index.json" "FL2VA/*" "LICENSE" \
+  --local-dir weights/MiniMax-H3
+```
+
+If the Hub requests authentication, run `hf auth login` with an account that has access. To reuse an existing download, pass `--model-root /path/to/MiniMax-H3`, pointing to the directory that contains `FL2VA/`.
+
+### EasySwitch inference weights
+
+Download all three EasySwitch weight files and their checksum manifest into `weights/EasySwitch/`. [EasySwitch weights](https://huggingface.co/LuckyLiGY/EasySwitch/tree/main)
+
+```bash
+hf download LuckyLiGY/EasySwitch \
+  --include "easyswitch_*.safetensors" "weights.json" \
+  --local-dir weights/EasySwitch
+```
+
+After downloading the weights, the inference script uses the following layout by default.
+
+```text
+EasySwitch/
+├── inference.py
+├── requirements.txt
+├── pyproject.toml
+├── src/
+│   ├── easyswitch/
+│   └── easyswitch_core/
+├── demos/
+│   ├── A-S007/
+│   │   ├── case.json
+│   │   ├── person.jpg
+│   │   ├── A.jpg
+│   │   ├── B.jpg
+│   │   ├── C.jpg
+│   │   └── D.jpg
+│   └── ...
+└── weights/
+    ├── EasySwitch/
+    │   ├── easyswitch_lora.safetensors
+    │   ├── easyswitch_adapter.safetensors
+    │   ├── easyswitch_budget.safetensors
+    │   └── weights.json
+    └── MiniMax-H3/
+        ├── model_index.json
+        └── FL2VA/
+            ├── model_index.json
+            ├── transformer/
+            ├── text_encoder/
+            ├── tokenizer/
+            ├── processor/
+            ├── video_vae/
+            └── audio_vae/
+```
+
+## Run Inference
+
+The source directory includes ten demo configurations with input images, exact prompts, and fixed seeds. Image paths are resolved relative to each case's `case.json`. Outputs use a 480 × 864 canvas at 24 fps, with 32 kHz stereo audio.
+
+### Validate demo inputs
+
+This command checks the images, prompts, seeds, and window timing on CPU.
+
+```bash
+python inference.py --case all --validate-only
+```
+
+### Run a single demo
+
+```bash
+# A 30-second switch between two product pairs.
+CUDA_VISIBLE_DEVICES=0 python inference.py \
+  --case A-S007 --output outputs/demo_run
+
+# A 45-second A → B → A product-revisit sequence.
+CUDA_VISIBLE_DEVICES=0 python inference.py \
+  --case H018 --output outputs/recall_run
+
+# A 60-second sequence featuring four products.
+CUDA_VISIBLE_DEVICES=0 python inference.py \
+  --case E014 --output outputs/four_products
+```
+
+### Run all ten demos
+
+The cases run sequentially on the selected GPU.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python inference.py \
+  --case all --output outputs/all_demos
+```
+
+Each result is saved to `OUTPUT/CASE/video.mp4`, for example `outputs/all_demos/A-S007/video.mp4`. Choose a fresh `--output` directory for each experiment. Each run encodes its inputs again and continues from its own generated frame and audio boundary.
+
+| Case | Duration | Reference sequence |
+|---|---|---|
+| `A-S007` | 30 s | Digital clock + glass jar → game controller + French press |
+| `A-S013` | 30 s | Wireless charger + folding phone stand → instant camera + bamboo phone stand |
+| `A-S014` | 30 s | Peeler + French press → mini flashlight + mini zip pouch |
+| `A-S016` | 30 s | Game controller + soap dispenser → digital clock + oversized mug |
+| `A-S028` | 30 s | Glass jar + bamboo phone stand → soap dispenser + digital clock |
+| `A-S029` | 30 s | Portable speaker + French press → mini flashlight + glass jar |
+| `E014` | 60 s | Stainless-steel kettle → game controller → portable speaker → striped glass jug |
+| `H001` | 45 s | Pale-green dropper bottle → amber dropper bottle → original pale-green bottle |
+| `H009` | 45 s | Dark-green square bottle → clear silver-cap bottle → original dark-green bottle |
+| `H018` | 45 s | Green pump bottle → black serum bottle → original green pump bottle |
+
+### Use custom weight locations
+
+`--model-root` accepts the base-model directory. The three EasySwitch weight arguments accept individual files.
+
+```bash
+CUDA_VISIBLE_DEVICES=0 python inference.py \
+  --case E014 \
+  --model-root /data/models/MiniMax-H3 \
+  --lora /data/models/EasySwitch/easyswitch_lora.safetensors \
+  --adapter /data/models/EasySwitch/easyswitch_adapter.safetensors \
+  --budget /data/models/EasySwitch/easyswitch_budget.safetensors \
+  --output outputs/custom_weights
+```
 
 ## EasySwitch-Bench
 
@@ -37,6 +210,10 @@ Press play to watch either method here. Select a case title to play both videos 
 | **[Perfume bottle switching](https://guangyuankk.github.io/easyswitch/#result-featured-09)**<br>HOIVG-Bench · 45 s<br>A → B → A | <video src="https://github.com/user-attachments/assets/ab7d419b-0600-4899-bace-08d8bd9d5fc4" controls></video> | **TaoMate**<br><video src="https://github.com/user-attachments/assets/dad70701-20fb-4d34-908e-c3a4b76196a3" controls></video> |
 | **[Serum bottle switching](https://guangyuankk.github.io/easyswitch/#result-featured-10)**<br>HOIVG-Bench · 45 s<br>A → B → A | <video src="https://github.com/user-attachments/assets/52ba7e80-f987-4833-8e5d-02e46ee277c3" controls></video> | **TaoMate**<br><video src="https://github.com/user-attachments/assets/8b90f1de-a280-41b7-8bd8-e91b1567cf64" controls></video> |
 
+## License
+
+The base model and derived inference components are subject to the MiniMax H3 Community License supplied with the weights. Apache-licensed components retain their respective license terms. Dataset assets retain their original ownership and applicable terms. [License](https://huggingface.co/LuckyLiGY/EasySwitch/blob/main/LICENSE)
+
 ## Citation
 
 ```bibtex
@@ -44,6 +221,8 @@ Press play to watch either method here. Select a case title to play both videos 
   title={EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars},
   author={Li, Guangyuan and Xu, Shuolin and Yang, Xiaoda and Zhao, Lei and Xing, Wei and Hu, Xiaobin and Yan, Shuicheng},
   journal={arXiv preprint arXiv:2612.05000},
-  year={2026}
+  year={2026},
+  doi={10.48550/arXiv.2612.05000},
+  url={https://arxiv.org/abs/2612.05000}
 }
 ```

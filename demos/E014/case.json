@@ -1,0 +1,329 @@
+{
+  "code": "E014",
+  "protocol": "sequence",
+  "width": 480,
+  "height": 864,
+  "fps": 24,
+  "duration_seconds": 60,
+  "first_frame_image": "first_frame.png",
+  "windows": [
+    {
+      "case_id": "a_enter",
+      "seed": 8301,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product from <Picture 2>: a silver stainless-steel kettle with a rounded domed body and fine horizontal brushed texture, a large black arch handle, a circular silver lid with a black ring-shaped knob and a short angled spout capped with a black ring-topped whistle..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a silver stainless-steel kettle with a rounded domed body and fine horizontal brushed texture, a large black arch handle, a circular silver lid with a black ring-shaped knob and a short angled spout capped with a black ring-topped whistle..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue the actual preceding frame, preserving the presenter posture and ongoing hand motion. If any part of the preceding product is still visible, first finish carrying that entire preceding product beyond the right image boundary. Then naturally bring this next product into view from outside the lower edge with continuous physically supported movement and present it steadily. Previously removed products stay outside the view. Keep the removal and the new arrival sequential; do not turn one product into another or replace it in place. Hold the black arch handle and support the cool empty kettle underneath with the other hand, keeping the lid and capped spout visible without pouring. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This silver kettle has a black arched handle.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 0,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "6d42c525febd60632c82f0588cf3e985bc17b1954b0145bb075631ecc527a097",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "a",
+          "image": "a.jpg",
+          "sha256": "23d514028fcca8e71568447b357c6b9a05b5982a04aea0be374df09c71ff4004",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "a"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_hold",
+      "seed": 8302,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a silver stainless-steel kettle with a rounded domed body and fine horizontal brushed texture, a large black arch handle, a circular silver lid with a black ring-shaped knob and a short angled spout capped with a black ring-topped whistle..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a silver stainless-steel kettle with a rounded domed body and fine horizontal brushed texture, a large black arch handle, a circular silver lid with a black ring-shaped knob and a short angled spout capped with a black ring-topped whistle..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue holding the same already-visible product from the preceding frame. Make one small presentation adjustment and then hold it steady. Do not replace it, add another item, or substantially rotate it. Hold the black arch handle and support the cool empty kettle underneath with the other hand, keeping the lid and capped spout visible without pouring. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Fine metal lines cover the rounded kettle body.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 5,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "b53cd5747e5f2cdc4011dec30ecb93b4ecd142fa4e7f122f9aa766cdb2a23dea",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_exit",
+      "seed": 8303,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a silver stainless-steel kettle with a rounded domed body and fine horizontal brushed texture, a large black arch handle, a circular silver lid with a black ring-shaped knob and a short angled spout capped with a black ring-topped whistle..\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Black ring details top the lid and short spout.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 10,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "3b96a4093242439048ee65074c6bb2b7b58caf3d0ee1ef21ae546973c826e3d2",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_enter",
+      "seed": 8304,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product from <Picture 2>: a matte black game controller with two tapered hand grips, two offset black thumbsticks, a cross-shaped directional pad inside a round housing, a white Xbox emblem at the top and four small face buttons labeled Y in yellow, X in blue, B in red and A in green..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a matte black game controller with two tapered hand grips, two offset black thumbsticks, a cross-shaped directional pad inside a round housing, a white Xbox emblem at the top and four small face buttons labeled Y in yellow, X in blue, B in red and A in green..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue the actual preceding frame, preserving the presenter posture and ongoing hand motion. If any part of the preceding product is still visible, first finish carrying that entire preceding product beyond the right image boundary. Then naturally bring this next product into view from outside the lower edge with continuous physically supported movement and present it steadily. Previously removed products stay outside the view. Keep the removal and the new arrival sequential; do not turn one product into another or replace it in place. Hold one grip in each hand with the front face angled toward the viewer, keeping the sticks and colored letter buttons unobstructed. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This matte black controller has two curved grips.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 15,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "27957c9b4c0e5d73d4e3e11ef18ab8efa5da76d3db8abdd51da10345087c0ad8",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "b",
+          "image": "b.jpg",
+          "sha256": "244b3778356f64686df289c72eb3e7d4ab0147a86df6da051836f866e0fb4c4b",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "b"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_hold",
+      "seed": 8305,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a matte black game controller with two tapered hand grips, two offset black thumbsticks, a cross-shaped directional pad inside a round housing, a white Xbox emblem at the top and four small face buttons labeled Y in yellow, X in blue, B in red and A in green..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a matte black game controller with two tapered hand grips, two offset black thumbsticks, a cross-shaped directional pad inside a round housing, a white Xbox emblem at the top and four small face buttons labeled Y in yellow, X in blue, B in red and A in green..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue holding the same already-visible product from the preceding frame. Make one small presentation adjustment and then hold it steady. Do not replace it, add another item, or substantially rotate it. Hold one grip in each hand with the front face angled toward the viewer, keeping the sticks and colored letter buttons unobstructed. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Offset thumbsticks sit beside the colored letter buttons.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 20,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "6845b34d8723aae238c7345b9916c57180d68c0075bcfc7b3455e002357f8c16",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_exit",
+      "seed": 8306,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a matte black game controller with two tapered hand grips, two offset black thumbsticks, a cross-shaped directional pad inside a round housing, a white Xbox emblem at the top and four small face buttons labeled Y in yellow, X in blue, B in red and A in green..\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] A round directional pad anchors the front controls.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 25,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "cfeb3b16cc4345f376437284f153bf808ee67504a83c7e5c71b23e10f61a9968",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "c_enter",
+      "seed": 8307,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product from <Picture 2>: a compact orange speaker with a rounded rectangular body wrapped in orange woven fabric, large pale blue JBL letters on the front, pale blue playback symbols along the top and an orange fabric carry loop with a pale blue band on one side..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a compact orange speaker with a rounded rectangular body wrapped in orange woven fabric, large pale blue JBL letters on the front, pale blue playback symbols along the top and an orange fabric carry loop with a pale blue band on one side..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue the actual preceding frame, preserving the presenter posture and ongoing hand motion. If any part of the preceding product is still visible, first finish carrying that entire preceding product beyond the right image boundary. Then naturally bring this next product into view from outside the lower edge with continuous physically supported movement and present it steadily. Previously removed products stay outside the view. Keep the removal and the new arrival sequential; do not turn one product into another or replace it in place. Support the speaker body with one hand and lightly steady the side with the other, keeping the pale blue front lettering and side loop visible. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This small orange speaker has a woven surface.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 30,
+      "duration_seconds": 5,
+      "product": "c",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "55b87dec08ecc41cbde8be73cd2c3c5abca01e28a6275cc399ecd44fecbf7496",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "c",
+          "image": "c.jpg",
+          "sha256": "653e99a01433c8e938cb17f30dc9eef9f387812568703b88a45372c1e65a0e37",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "c"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "c_hold",
+      "seed": 8308,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a compact orange speaker with a rounded rectangular body wrapped in orange woven fabric, large pale blue JBL letters on the front, pale blue playback symbols along the top and an orange fabric carry loop with a pale blue band on one side..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a compact orange speaker with a rounded rectangular body wrapped in orange woven fabric, large pale blue JBL letters on the front, pale blue playback symbols along the top and an orange fabric carry loop with a pale blue band on one side..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue holding the same already-visible product from the preceding frame. Make one small presentation adjustment and then hold it steady. Do not replace it, add another item, or substantially rotate it. Support the speaker body with one hand and lightly steady the side with the other, keeping the pale blue front lettering and side loop visible. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Pale blue letters stand out against the orange body.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 35,
+      "duration_seconds": 5,
+      "product": "c",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "33c3c46cf7d7998c7fb4b679426054ee5719469e90c3016aa5aa183ab3bb49bb",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "c_exit",
+      "seed": 8309,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a compact orange speaker with a rounded rectangular body wrapped in orange woven fabric, large pale blue JBL letters on the front, pale blue playback symbols along the top and an orange fabric carry loop with a pale blue band on one side..\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] A short side loop includes a pale blue band.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 40,
+      "duration_seconds": 5,
+      "product": "c",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "7c5ba355f7a62452092e33200c00f0a580e27d134e6c96fcf7c5fb32caa3ae04",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "d_enter",
+      "seed": 8310,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product from <Picture 2>: a translucent emerald-green glass jug with a bulbous lower body, a narrower neck, many long vertical ribs, a flared open lip forming a pouring spout and one thick curved green glass side handle..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a translucent emerald-green glass jug with a bulbous lower body, a narrower neck, many long vertical ribs, a flared open lip forming a pouring spout and one thick curved green glass side handle..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue the actual preceding frame, preserving the presenter posture and ongoing hand motion. If any part of the preceding product is still visible, first finish carrying that entire preceding product beyond the right image boundary. Then naturally bring this next product into view from outside the lower edge with continuous physically supported movement and present it steadily. Previously removed products stay outside the view. Keep the removal and the new arrival sequential; do not turn one product into another or replace it in place. Hold the handle with one hand and support the base with the other, keeping the ribbed green body upright and empty without pouring. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This transparent green glass jug has vertical ribs.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 45,
+      "duration_seconds": 5,
+      "product": "d",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "9dbde442289eb87c0f2f3eb8dffa0ff4428daede23b76c2dd11ed878e42591cb",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "d",
+          "image": "d.jpg",
+          "sha256": "2a4d14786570b3125073dc312cb6289607e3b3b368f97b4a2fabbcc1bd2d3c4d",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "d"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "d_hold",
+      "seed": 8311,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a translucent emerald-green glass jug with a bulbous lower body, a narrower neck, many long vertical ribs, a flared open lip forming a pouring spout and one thick curved green glass side handle..\nsummary: [reference generation] One continuous photorealistic five-second product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: fully_preserved - a translucent emerald-green glass jug with a bulbous lower body, a narrower neck, many long vertical ribs, a flared open lip forming a pouring spout and one thick curved green glass side handle..\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. One presenter sits upright with torso and shoulders square to the camera, head straight and gaze forward. Both empty hands rest separately and naturally on the completely clear tabletop, with both forearms visible. Keep the same an office with a framed cityscape print and background office chairs; a clean light wooden table. The head-to-hands span is approximately two thirds of image height and the foreground table is a shallow lower strip. Continue holding the same already-visible product from the preceding frame. Make one small presentation adjustment and then hold it steady. Do not replace it, add another item, or substantially rotate it. Hold the handle with one hand and support the base with the other, keeping the ribbed green body upright and empty without pouring. Keep the face visible and the presenter's own clothing unchanged. Preserve product color, material, shape and visible marks without inventing text. Maintain continuous movement and natural finger contact. Keep the same product identity and a stable product-to-body scale whenever the product is visible. No cuts, zooms, captions, added graphics or other people. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Its rounded body narrows toward the flared lip.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 50,
+      "duration_seconds": 5,
+      "product": "d",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "29d369645217f6cfbbb8a963c1be6de89389af9e7a2149e149e17612e4787269",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "d_exit",
+      "seed": 8312,
+      "prompt": "subject_definitions: <Subject 1> is the adult presenter from <Picture 1>: An adult male presenter with short neatly styled dark hair, close dark stubble and a medium-brown natural complexion, wearing a plain black long-sleeved button-up shirt.. <Subject 2> is the exact product: a translucent emerald-green glass jug with a bulbous lower body, a narrower neck, many long vertical ribs, a flared open lip forming a pouring spout and one thick curved green glass side handle..\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the exact face, hair, own clothing and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] A thick curved handle matches the green glass.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 55,
+      "duration_seconds": 5,
+      "product": "d",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "f35fb538e8e816064eda3928892412ae9ec1161439be74d5556f0e3f06b5b8d4",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "e19d59ae3f90ff3be6ab84c35bda26e817e2ce1d9b5467c1acf0f52fd14401b9",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    }
+  ],
+  "first_frame_sha256": "c1a73ba6467b3e17c499fdfe4bda5cbb80c2eb08f73430dea916c92e4dd89011",
+  "title": "A → B → C → D · Stainless-steel kettle, Game controller, Portable speaker, Striped glass jug"
+}

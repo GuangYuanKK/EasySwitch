@@ -1,0 +1,91 @@
+{
+  "code": "A-S014",
+  "protocol": "dual_pair",
+  "width": 480,
+  "height": 864,
+  "fps": 24,
+  "duration_seconds": 30,
+  "windows": [
+    {
+      "case_id": "window_00",
+      "seed": 34301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product A: a slim bright green potato peeler with a gently tapered rounded plastic handle, a circular hanging hole and a narrow silver double-edged slotted peeling head extending from the top. <Picture 3> is product B: a clear cylindrical glass French press with a small pouring lip, a black flat lid with a round plunger knob, a curved black side handle, a black open-footed base, one silver band and a visible metal rod and round mesh filter inside.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold A on image-left and B on image-right. Product A: Grip the lower green handle with one hand, keeping the silver peeling head and the hanging hole visible. Display only; do not peel or cut. Product B: Hold the empty small French press upright by its black side handle with one hand. Keep the assembled plunger, glass body and metal filter visible without pressing.\nSeconds 0-3: Bring A and B into view with continuous supported hand motion; one item per hand. C and D remain absent. Seconds 3-11: Show A and B together below the chin, with both identities recognizable and plausible scale. Seconds 11-15: Carry A completely beyond the left image boundary, then B completely beyond the right boundary, ending with empty hands.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Here are a green peeler and a glass French press. Notice the slim handle and silver head on the first, and the black handle and metal filter on the second. Now I will move both out of view.</d>\n",
+      "prompt_sha256": "1e9a83ba4279bc1b154bce8fe822af9fbd3db2b8165acbe4ce272272399ca989",
+      "start_seconds": 0,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "7a2b0baaec289c488e8735482e2a4f6d34a7dfb80e476a5d81a8dd51cfd885ac",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "A",
+          "image": "A.jpg",
+          "sha256": "14b8056f7f20c1c08214cc23eaf9fa3aca083d27c6f619eb566158375b86dd21",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "A"
+          }
+        },
+        {
+          "role": "B",
+          "image": "B.jpg",
+          "sha256": "67cf07ff5a3d82ee6b8ed38ad3527e0b6aa8d64889e99ce840b7fcba18c1907e",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "B"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "window_01",
+      "seed": 35301,
+      "prompt": "<Picture 1> is the exact original presenter. <Picture 2> is product C: A tiny metallic-blue cylindrical flashlight with longitudinal grip grooves, a ridged head, a silver lens rim and a small key-ring hole at the tail; shown unlit. <Picture 3> is product D: A tiny bright-blue woven-plastic zip pouch shaped like a miniature shopping tote, with two blue-and-yellow handles, yellow zip edging and an attached short metal chain and clip.\nKeep the exact presenter, clothing, background, framing, lighting and fixed camera. Naturally release the source pose to show two small separate items, one in each hand, below the chin. Keep both product identities and the face unobstructed, with plausible original product-to-body scale. Use one hand per product, no second-hand assistance, no support against the torso, and no enlargement or miniaturization. Show natural finger contact and sequential physical entry and removal. No in-place object replacement, morphing, cuts, zooms, captions or added graphics. Image-left and image-right are camera coordinates. Preserve visible details without inventing markings.\nDuring joint display, hold C on image-left and D on image-right. Product C: Hold the blue flashlight across the fingers of one hand with a light grip around the middle, angle its unlit lens slightly toward the camera and keep it at chest height; leave the head and tail assembled. Product D: Support the tiny blue pouch body in one palm with fingers at its lower edge, keep the zipper closed and the small handles upright, and let its attached chain hang beside it; hold it below the face without opening it.\nSeconds 0-3: Continue the actual preceding end state. Finish removing any remaining A or B, then bring C and D into view sequentially. No in-place replacement or morphing. Seconds 3-15: Keep C and D jointly recognizable until the end; A and B remain absent from the entire image.\nThe same presenter speaks naturally in English with synchronized lips: <d>[English] Now, let us switch pairs. Here are a blue mini flashlight and a blue mini key pouch. Notice the textured grip and silver lens rim on the first, and the yellow details and metal clip on the second. Both stay in view.</d>\n",
+      "prompt_sha256": "916acd8195729067a1f05e49a667eadcef1059ca0936f4941ccf37240bf938ff",
+      "start_seconds": 15,
+      "duration_seconds": 15,
+      "references": [
+        {
+          "role": "person",
+          "image": "person.jpg",
+          "sha256": "7a2b0baaec289c488e8735482e2a4f6d34a7dfb80e476a5d81a8dd51cfd885ac",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "C",
+          "image": "C.png",
+          "sha256": "fffe24d8de0bc0ba2de066617159a3125c0e09667706bf7023110b7c7bce0d13",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "C"
+          }
+        },
+        {
+          "role": "D",
+          "image": "D.jpg",
+          "sha256": "c882e1bfda68ea8515684e753c264bcd97661de4a44a45364fd9a12d009ad626",
+          "reference_geometry": {
+            "width": 512,
+            "height": 512,
+            "name": "D"
+          }
+        }
+      ]
+    }
+  ],
+  "title": "(A + B) → (C + D) · Peeler, French press, Mini flashlight, Mini zip pouch"
+}

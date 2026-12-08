@@ -1,0 +1,250 @@
+{
+  "code": "H001",
+  "protocol": "sequence",
+  "width": 480,
+  "height": 864,
+  "fps": 24,
+  "duration_seconds": 45,
+  "first_frame_image": "first_frame.png",
+  "windows": [
+    {
+      "case_id": "a_enter",
+      "seed": 8301,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product from <Picture 2>: a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Starting from the current person frame, physically bring the requested product from outside the right edge using natural hand movements. End holding its recognizable front below the face. Keep removal and arrival sequential without transforming one product into another. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here is the bottle. Let me show you.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 0,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "5a3a269dd7a227b6a634d01ef58ea4f42d4f40bf21a16be25df8ab5e4170270d",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "a",
+          "image": "a.png",
+          "sha256": "a1690536ed970cdecc095952c14c7061f16e8131d01077a2f47ec27b6fbd766d",
+          "reference_geometry": {
+            "width": 288,
+            "height": 512,
+            "name": "a"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_hold",
+      "seed": 8302,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here are the color and shape of this bottle.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 5,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "fd96b3e1f267ed6450a042aebe6fde9d3fc0a5347481ba21cb2c2629146e9025",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_exit",
+      "seed": 8303,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This bottle has its own color and design.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 10,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "e4973c87e8c46833b9707357a750570c0f7b136d612162c1d746d55cccca4e20",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_enter",
+      "seed": 8304,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product from <Picture 2>: a small amber brown glass dropper bottle with a black rubber pipette cap and a pale green rectangular front label.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a small amber brown glass dropper bottle with a black rubber pipette cap and a pale green rectangular front label.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue the actual preceding frame. Finish carrying any visible preceding product beyond the right image boundary before bringing the next item into view. physically bring the requested product from outside the right edge using natural hand movements. End holding its recognizable front below the face. Keep removal and arrival sequential without transforming one product into another. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here is the bottle. Let me show you.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 15,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "9ad8c4f698a5ae4dcf13e02730afd020885dc25d32ffca08970812d495ddacce",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "b",
+          "image": "b.png",
+          "sha256": "bfb3ffc323a695e262e19a1f1f8313a677ac0bb3f80e1a7ccd34656cf6071908",
+          "reference_geometry": {
+            "width": 288,
+            "height": 512,
+            "name": "b"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_hold",
+      "seed": 8305,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a small amber brown glass dropper bottle with a black rubber pipette cap and a pale green rectangular front label.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a small amber brown glass dropper bottle with a black rubber pipette cap and a pale green rectangular front label.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here are the color and shape of this bottle.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 20,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "6c1398adb257302e39ffc36163a90a20f2ba8eaae05ce0455d1eae10f99e7d04",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "b_exit",
+      "seed": 8306,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a small amber brown glass dropper bottle with a black rubber pipette cap and a pale green rectangular front label.\nsummary: [reference generation] The presenter takes the product out of view.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: preserved_while_visible.\ndetailed_description: [Shot 1] Fixed camera. The presenter takes the whole product out of the shot through the right edge, leaving no part of it visible. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This bottle has its own color and design.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 25,
+      "duration_seconds": 5,
+      "product": "b",
+      "phase": "exit",
+      "bank_read": false,
+      "prompt_sha256": "4cd8505a36d5bd040f5355fad9d11186041cf98aac4f5b08b2105b3268febb53",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_recall",
+      "seed": 8307,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the same earlier product from <Picture 2>: a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\nsummary: [reference generation] The presenter brings back the same earlier product after the other product was put aside.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: recover_the_same_prior_identity - a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue the actual preceding frame. Finish carrying any visible preceding product beyond the right image boundary before bringing the next item into view. physically bring back the same earlier product from outside the right edge using natural hand movements. End holding its recognizable front below the face. Keep removal and arrival sequential without transforming one product into another. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Here is the same bottle again.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 30,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "enter",
+      "bank_read": true,
+      "prompt_sha256": "816ac7fb99f763980f0c2a37e2e0bae69d7808731ee14f032e9c3cabc7963880",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        },
+        {
+          "role": "a",
+          "image": "a.png",
+          "sha256": "a1690536ed970cdecc095952c14c7061f16e8131d01077a2f47ec27b6fbd766d",
+          "reference_geometry": {
+            "width": 288,
+            "height": 512,
+            "name": "a"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_recall_hold1",
+      "seed": 8308,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] Look again at the details of this bottle.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 35,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "2ece16bbd9b0a2725814ba79abeaa70a90f1fb043936a858a9730c213fa0a8e1",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    },
+    {
+      "case_id": "a_recall_hold2",
+      "seed": 8309,
+      "prompt": "subject_definitions: <Subject 1> is the same adult presenter from <Picture 1>, retaining their face, hairstyle and own clothing. <Subject 2> is the exact product: a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\nsummary: [reference generation] One continuous photorealistic product presentation segment.\nretention_analysis: <Subject 1>: fully_preserved - keep the same presenter, own clothing, background and body scale. <Subject 2>: fully_preserved - a small pale green rectangular glass dropper bottle with a matching pale green pipette cap and a light rectangular front label.\ndetailed_description: [Shot 1] Fixed portrait camera at eye level. Retain the person reference setting, background, lighting and body scale. Continue holding the same already-visible product from the actual preceding frame. Present its recognizable front below the face with small natural hand movements. Keep the presenter's face visible and own clothing unchanged. Keep the same product identity and a stable product-to-body scale whenever the product is visible. Preserve the visible product color, shape and marks without inventing text. Maintain natural hand contact and physically continuous movement. No camera cuts, subtitles, added text or screen graphics. The same single presenter speaks naturally in English with synchronized lips: <d>[English] This is the same bottle from earlier.</d>\noverall_soundscape: One consistent clear English speaker, faint ambient room sound and quiet synchronized product handling sounds.\nnon_diegetic_music: None.",
+      "start_seconds": 40,
+      "duration_seconds": 5,
+      "product": "a",
+      "phase": "hold",
+      "bank_read": false,
+      "prompt_sha256": "47a147d5fe207debb62a7acee12f97684599b695859b8937b187e43070b72f0d",
+      "references": [
+        {
+          "role": "person",
+          "image": "person.png",
+          "sha256": "1da0d51aa57677ba10667fa9b40d6690876a213226e5b60a3187f95ec349ac61",
+          "reference_geometry": {
+            "width": 480,
+            "height": 864,
+            "name": "person"
+          }
+        }
+      ]
+    }
+  ],
+  "first_frame_sha256": "03e3a25ac8c6df180cff630991ba931a091eece749cd747aaa3e5080ad7336f0",
+  "title": "A → B → A · Bottle, Bottle"
+}
