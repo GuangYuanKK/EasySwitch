@@ -129,6 +129,19 @@ This command checks the images, prompts, seeds, and window timing on CPU.
 python inference.py --case all --validate-only
 ```
 
+### Run the local Gradio app (optional)
+
+After installing the inference dependencies and downloading the weights, run the following commands from the repository root.
+
+```bash
+python -m pip install "gradio==6.17.3" "huggingface-hub>=0.34,<1"
+CUDA_VISIBLE_DEVICES=0 python gradio_app.py
+```
+
+Open [http://127.0.0.1:7860](http://127.0.0.1:7860), choose a **Case**, review the reference images, and click **Generate full video**. The app calls `inference.py` for the complete 30, 45, or 60 seconds using the prompts and fixed seeds in the selected `case.json`. It runs one job at a time on your GPU.
+
+Each run saves `outputs/gradio/<run>/<case>/video.mp4` and `outputs/gradio/<run>/inference.log`. Use `--port` to change the local port or `--output` to change the parent directory. The app also accepts the same weight paths as the command line.
+
 ### Run a single demo
 
 ```bash
